@@ -1,0 +1,24 @@
+1. Verify uv installation on your system
+2. Create a dir & open VSCode inside that
+3. Command -> [uv init .]
+4. Command -> [uv add fastmcp]
+5. Command -> [.venv\Scripts\Activate.ps1]
+6. Verify fastmcp installation -> [fastmcp version]
+7. Add server code to main.py
+
+8. Command to run inspector -> "npx @modelcontextprotocol/inspector uv run python main.py"
+9. Command to run mcp server -> "uv run fastmcp run main.py"
+10. Edit config of ClaudeDesktop:
+
+---
+"my-mcp-server": {
+  "command": "C:\\Users\\Personal\\anaconda3\\Scripts\\uv.exe",
+  "args": [
+    "run",
+    "--directory",
+    "C:\\Users\\Personal\\Document\\pw-genai-mcp-server-dev",
+    "python",
+    "main.py"
+  ]
+}
+---
