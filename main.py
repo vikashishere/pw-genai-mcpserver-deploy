@@ -128,4 +128,5 @@ def estimate_resolution_time(priority: str) -> str:
 
 
 if __name__=="__main__":
-    mcp.run() # For local use only
+    # mcp.run() # For local use only
+    mcp.run(transport="http", host="0.0.0.0", port=8080) # remote use
